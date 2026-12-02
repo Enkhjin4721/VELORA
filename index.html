@@ -1,0 +1,896 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA | Beyond Pure Water</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Дээд цэс -->
+
+<header>
+
+    <a href="#home" class="logo">
+        VELORA<span>.</span>
+        <small>BEYOND PURE WATER</small>
+    </a>
+
+    <nav>
+        <a href="guide.html">Видео заавар</a>
+        <a href="#home">Нүүр</a>
+        <a href="#products">Бүтээгдэхүүн</a>
+        <a href="#technology">Технологи</a>
+        <a href="#service">Үйлчилгээ</a>
+        <a href="#filter">Smart Care</a>
+        <a href="#contact">Холбоо барих</a>
+    </nav>
+    <a href="guide.html">Видео заавар</a>
+
+    <div class="header-actions">
+
+        <a href="login.html">♙ Нэвтрэх</a>
+
+        <button onclick="openCart()">
+            🛒 <span id="cartCount">0</span>
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- Нүүр хуудас -->
+
+<section class="hero" id="home">
+
+    <div class="bubble bubble1"></div>
+    <div class="bubble bubble2"></div>
+    <div class="bubble bubble3"></div>
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            <span class="dot"></span>
+            THE FUTURE OF PURE WATER
+        </div>
+
+        <h1>
+            Уснаас эхлэх<br>
+            <span>шинэ эрин.</span>
+        </h1>
+
+        <p>
+            Дусал бүрд цэвэршилт.
+            Өдөр бүрд тав тух.
+            Таны амьдралд зориулсан дэвшилтэт технологи.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#products" class="btn">
+                Цуглуулга үзэх →
+            </a>
+
+            <a href="#technology" class="outline-btn">
+                Технологитой танилцах
+            </a>
+
+        </div>
+
+        <div class="hero-caption">
+            DESIGNED FOR A BETTER TOMORROW
+        </div>
+
+    </div>
+
+    <div class="hero-number">
+        <span>VELORA.</span>
+    </div>
+
+</section>
+
+
+<!-- Давуу тал -->
+
+<section class="benefits">
+
+    <div>
+        <span>01.</span>
+        <h3>Ухаалаг технологи</h3>
+        <p>Олон шатлалт шүүлтүүр</p>
+    </div>
+
+    <div>
+        <span>02.</span>
+        <h3>Premium дизайн</h3>
+        <p>Орчин үеийн интерьер</p>
+    </div>
+
+    <div>
+        <span>03.</span>
+        <h3>Мэргэжлийн үйлчилгээ</h3>
+        <p>Таны хаягаар очих үйлчилгээ</p>
+    </div>
+
+    <div>
+        <span>04.</span>
+        <h3>Smart Care</h3>
+        <p>Фильтр солих сануулга</p>
+    </div>
+
+</section>
+
+
+<!-- Бүтээгдэхүүн -->
+
+<section class="products section" id="products">
+
+    <div class="section-heading reveal">
+
+        <p class="eyebrow">01 / THE COLLECTION</p>
+
+        <h2>
+            Таны амьдралын
+            <span>шинэ стандарт.</span>
+        </h2>
+
+        <p>Өөрт тохирох технологийг сонгоорой.</p>
+
+    </div>
+
+    <!-- Ангилал -->
+
+    <div class="product-tools">
+
+        <div class="categories">
+
+            <button class="active"
+                    onclick="filterProducts('all', this)">
+                Бүгд
+            </button>
+
+            <button onclick="filterProducts('purifier', this)">
+                Ус цэвэршүүлэгч
+            </button>
+
+            <button onclick="filterProducts('shower', this)">
+                Шүршүүрийн төхөөрөмж
+            </button>
+
+            <button onclick="filterProducts('filter', this)">
+                Солих фильтр
+            </button>
+
+        </div>
+
+        <input type="search" id="search"
+               placeholder="Бүтээгдэхүүн хайх..."
+               oninput="searchProducts()">
+
+    </div>
+
+    <div class="product-list">
+
+        <!-- 1. VELORA Premium -->
+
+        <article class="product-card reveal"
+                 data-category="purifier">
+
+            <div class="product-image">
+
+                <span class="product-tag">PREMIUM</span>
+
+                <img src="product1.png"
+                     alt="VELORA Premium">
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="eyebrow">SIGNATURE COLLECTION</p>
+
+                <h3>VELORA Premium</h3>
+
+                <p>Олон шатлалт ус цэвэршүүлэх систем.</p>
+
+                <div class="features">
+                    <span>RO систем</span>
+                    <span>Smart design</span>
+                </div>
+
+                <h4>1,850,000₮</h4>
+
+                <button onclick="addToCart('VELORA Premium', 1850000)">
+                    Сагсанд нэмэх +
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- 2. VELORA Pure -->
+
+        <article class="product-card reveal"
+                 data-category="purifier">
+
+            <div class="product-image">
+
+                <span class="product-tag">PURE SERIES</span>
+
+                <img src="product2.png"
+                     alt="VELORA Pure">
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="eyebrow">ESSENTIAL COLLECTION</p>
+
+                <h3>VELORA Pure</h3>
+
+                <p>Өдөр тутмын хэрэглээний усны шүүлтүүр.</p>
+
+                <div class="features">
+                    <span>Compact</span>
+                    <span>Easy care</span>
+                </div>
+
+                <h4>890,000₮</h4>
+
+                <button onclick="addToCart('VELORA Pure', 890000)">
+                    Сагсанд нэмэх +
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- 3. Шүршүүрийн төхөөрөмж -->
+
+        <article class="product-card reveal"
+                 data-category="shower">
+
+            <div class="product-image">
+
+                <span class="product-tag">LIFESTYLE</span>
+
+                <img src="filter1.png"
+                     alt="VELORA Shower">
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="eyebrow">BATH COLLECTION</p>
+
+                <h3>VELORA Shower</h3>
+
+                <p>Шүршүүрийн ус шүүх төхөөрөмж.</p>
+
+                <div class="features">
+                    <span>Compact</span>
+                    <span>Daily care</span>
+                </div>
+
+                <h4>125,000₮</h4>
+
+                <button onclick="addToCart('VELORA Shower', 125000)">
+                    Сагсанд нэмэх +
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- 4. PP фильтр -->
+
+        <article class="product-card reveal"
+                 data-category="filter">
+
+            <div class="product-image">
+
+                <span class="product-tag">STAGE 01</span>
+
+                <img src="pp.png"
+                     alt="PP фильтр">
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="eyebrow">SEDIMENT FILTER</p>
+
+                <h3>PP фильтр</h3>
+
+                <p>Усан дахь элс, зэв, тунадас шүүнэ.</p>
+
+                <div class="features">
+                    <span>1-р шат</span>
+                    <span>3–6 сар*</span>
+                </div>
+
+                <h4>15,000₮</h4>
+
+                <button onclick="addToCart('PP фильтр', 15000)">
+                    Сагсанд нэмэх +
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- 5. Carbon фильтр -->
+
+        <article class="product-card reveal"
+                 data-category="filter">
+
+            <div class="product-image">
+
+                <span class="product-tag">STAGE 02</span>
+
+                <img src="carbon.png"
+                     alt="Carbon фильтр">
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="eyebrow">CARBON TECHNOLOGY</p>
+
+                <h3>Carbon фильтр</h3>
+
+                <p>Хлор, тааламжгүй үнэр, амтыг бууруулна.</p>
+
+                <div class="features">
+                    <span>2-р шат</span>
+                    <span>6 сар*</span>
+                </div>
+
+                <h4>25,000₮</h4>
+
+                <button onclick="addToCart('Carbon фильтр', 25000)">
+                    Сагсанд нэмэх +
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- 6. RO мембран -->
+
+        <article class="product-card reveal"
+                 data-category="filter">
+
+            <div class="product-image">
+
+                <span class="product-tag">STAGE 03</span>
+
+                <img src="ro.png"
+                     alt="RO мембран">
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="eyebrow">REVERSE OSMOSIS</p>
+
+                <h3>RO мембран</h3>
+
+                <p>Усанд ууссан зарим бодисыг бууруулна.</p>
+
+                <div class="features">
+                    <span>3-р шат</span>
+                    <span>12–24 сар*</span>
+                </div>
+
+                <h4>85,000₮</h4>
+
+                <button onclick="addToCart('RO мембран', 85000)">
+                    Сагсанд нэмэх +
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- 7. Шүршүүрийн солих фильтр -->
+
+        <article class="product-card reveal"
+                 data-category="filter">
+
+            <div class="product-image">
+
+                <span class="product-tag">BATH CARE</span>
+
+                <img src="showerfilter.png"
+                     alt="Шүршүүрийн солих фильтр">
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="eyebrow">SHOWER REPLACEMENT</p>
+
+                <h3>Шүршүүрийн солих фильтр</h3>
+
+                <p>VELORA Shower төхөөрөмжийн солих шүүлтүүр.</p>
+
+                <div class="features">
+                    <span>Shower care</span>
+                    <span>3–6 сар*</span>
+                </div>
+
+                <h4>35,000₮</h4>
+
+                <button onclick="addToCart('Шүршүүрийн солих фильтр', 35000)">
+                    Сагсанд нэмэх +
+                </button>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <p class="filter-note">
+        * Солих хугацаа нь жишээ бөгөөд усны чанар,
+        хэрэглээ, үйлдвэрлэгчийн заавраас хамаарна.
+    </p>
+
+</section>
+
+
+<!-- Технологи -->
+
+<section class="technology section" id="technology">
+
+    <div class="technology-image reveal">
+
+        <img src="product2.png"
+             alt="Ус шүүх технологи">
+
+        <div class="image-label">
+            VELORA / WATER TECHNOLOGY
+        </div>
+
+    </div>
+
+    <div class="technology-content reveal">
+
+        <p class="eyebrow">02 / OUR TECHNOLOGY</p>
+
+        <h2>
+            Дусал бүрийн цаана<br>
+            <span>технологи бий.</span>
+        </h2>
+
+        <p>
+            Олон шатлалт шүүлтүүр нь усан дахь
+            төрөл бүрийн хольцыг бууруулах зориулалттай.
+        </p>
+
+        <div class="tech-step">
+
+            <span>01</span>
+
+            <div>
+                <h3>PP фильтр</h3>
+                <p>Элс, зэв, тунадас зэрэг хэсгүүдийг шүүнэ.</p>
+            </div>
+
+        </div>
+
+        <div class="tech-step">
+
+            <span>02</span>
+
+            <div>
+                <h3>Carbon фильтр</h3>
+                <p>Хлор, үнэр, амтыг бууруулахад тусална.</p>
+            </div>
+
+        </div>
+
+        <div class="tech-step">
+
+            <span>03</span>
+
+            <div>
+                <h3>RO мембран</h3>
+                <p>Усанд ууссан зарим бодисыг бууруулна.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Үйлчилгээ -->
+
+<section class="services section" id="service">
+
+    <div class="section-heading reveal">
+
+        <p class="eyebrow">03 / VELORA CARE</p>
+
+        <h2>Бүтээгдэхүүнээс <span>илүү.</span></h2>
+
+        <p>Хэрэглээний бүхий л хугацаанд таны дэргэд.</p>
+
+    </div>
+
+    <div class="service-list">
+
+        <div class="service-card reveal">
+
+            <div class="service-icon">⌂</div>
+
+            <h3>Суурилуулалт</h3>
+
+            <p>Таны хаягаар очиж төхөөрөмж суурилуулна.</p>
+
+            <a href="#contact"
+               onclick="chooseService('Төхөөрөмж суурилуулах')">
+                Хүсэлт өгөх →
+            </a>
+
+        </div>
+
+        <div class="service-card reveal">
+
+            <div class="service-icon">◉</div>
+
+            <h3>Фильтр солих</h3>
+
+            <p>Төхөөрөмжийн фильтрийг тохирох хугацаанд солино.</p>
+
+            <a href="#contact"
+               onclick="chooseService('Фильтр солих')">
+                Хүсэлт өгөх →
+            </a>
+
+        </div>
+
+        <div class="service-card reveal">
+
+            <div class="service-icon">⚙</div>
+
+            <h3>Засвар үйлчилгээ</h3>
+
+            <p>Төхөөрөмжийн ажиллагааг шалгаж засварлана.</p>
+
+            <a href="#contact"
+               onclick="chooseService('Засвар үйлчилгээ')">
+                Хүсэлт өгөх →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Smart Care -->
+
+<section class="smart-care section" id="filter">
+
+    <div class="smart-text reveal">
+
+        <p class="eyebrow">04 / SMART CARE SYSTEM</p>
+
+        <h2>
+            Бид сануулна.<br>
+            <span>Та санаа зовохгүй.</span>
+        </h2>
+
+        <p>
+            Фильтрийн ашиглалтын хугацаа,
+            солих огноо болон үйлчилгээний мэдэгдлээ
+            нэг дороос хянаарай.
+        </p>
+
+        <a href="login.html" class="btn">
+            Миний бүртгэл →
+        </a>
+
+    </div>
+
+    <div class="smart-panel reveal">
+
+        <div class="smart-top">
+
+            <h3>VELORA SMART</h3>
+
+            <span class="online">● Жишээ</span>
+
+        </div>
+
+        <div class="circle-progress">
+
+            <div>
+                <strong>85%</strong>
+                <p>Үлдсэн хугацаа</p>
+            </div>
+
+        </div>
+
+        <div class="filter-status">
+            <span>PP фильтр</span>
+            <span>85%</span>
+        </div>
+
+        <div class="progress">
+            <div style="width:85%"></div>
+        </div>
+
+        <div class="filter-status">
+            <span>Carbon фильтр</span>
+            <span>60%</span>
+        </div>
+
+        <div class="progress">
+            <div style="width:60%"></div>
+        </div>
+
+        <div class="filter-status">
+            <span>RO мембран</span>
+            <span>95%</span>
+        </div>
+
+        <div class="progress">
+            <div style="width:95%"></div>
+        </div>
+
+        <div class="filter-status">
+            <span>Шүршүүрийн фильтр</span>
+            <span>45%</span>
+        </div>
+
+        <div class="progress">
+            <div style="width:45%"></div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Түгээмэл асуулт -->
+
+<section class="faq section">
+
+    <div class="section-heading reveal">
+
+        <p class="eyebrow">05 / FAQ</p>
+
+        <h2>Түгээмэл <span>асуултууд.</span></h2>
+
+    </div>
+
+    <div class="faq-list">
+
+        <details>
+
+            <summary>
+                Фильтрээ хэдий хугацаанд солих вэ?
+            </summary>
+
+            <p>
+                Фильтрийн төрөл, усны чанар, хэрэглээ болон
+                үйлдвэрлэгчийн заавраас хамаарна.
+            </p>
+
+        </details>
+
+        <details>
+
+            <summary>
+                Хаягаар ирж суурилуулах уу?
+            </summary>
+
+            <p>
+                Үйлчилгээний хүсэлт хэсэгт хаягаа бүртгүүлнэ.
+            </p>
+
+        </details>
+
+        <details>
+
+            <summary>
+                Фильтр солих мэдэгдлээ хаанаас харах вэ?
+            </summary>
+
+            <p>
+                Өөрийн бүртгэлээр нэвтэрч
+                мэдэгдэл хэсгээс харна.
+            </p>
+
+        </details>
+
+        <details>
+
+            <summary>
+                Бүтээгдэхүүн хэрхэн захиалах вэ?
+            </summary>
+
+            <p>
+                Бүтээгдэхүүнээ сагсанд нэмээд
+                захиалгын хүсэлтээ илгээнэ.
+            </p>
+
+        </details>
+
+        <details>
+
+            <summary>
+                Солих фильтр тусад нь худалдаж авч болох уу?
+            </summary>
+
+            <p>
+                Болно. Бүтээгдэхүүний солих фильтр
+                ангиллаас төхөөрөмждөө тохирох
+                фильтрийг сонгон захиална.
+            </p>
+
+        </details>
+
+    </div>
+
+</section>
+
+
+<!-- Холбоо барих -->
+
+<section class="contact section" id="contact">
+
+    <div class="contact-info reveal">
+
+        <p class="eyebrow">06 / CONTACT US</p>
+
+        <h2>
+            Цэвэр ус.<br>
+            <span>Шинэ эхлэл.</span>
+        </h2>
+
+        <p>
+            Танд тохирох шийдлийг хамтдаа сонгоё.
+            Үйлчилгээний хүсэлтээ үлдээгээрэй.
+        </p>
+
+        <h3>VELORA SERVICE</h3>
+
+        <p>Улаанбаатар, Монгол улс</p>
+
+    </div>
+
+    <form class="contact-form" id="requestForm">
+
+        <h3>Үйлчилгээний хүсэлт</h3>
+
+        <label for="name">Таны нэр</label>
+
+        <input type="text" id="name"
+               placeholder="Нэрээ оруулна уу"
+               required>
+
+        <label for="phone">Утасны дугаар</label>
+
+        <input type="tel" id="phone"
+               placeholder="Утасны дугаар"
+               pattern="[0-9]{8}" required>
+
+        <label for="address">Үйлчилгээ авах хаяг</label>
+
+        <input type="text" id="address"
+               placeholder="Дүүрэг, хороо, байр, тоот"
+               required>
+
+        <label for="serviceType">Үйлчилгээний төрөл</label>
+
+        <select id="serviceType" required>
+
+            <option value="">Сонгох</option>
+            <option>Бүтээгдэхүүн захиалах</option>
+            <option>Төхөөрөмж суурилуулах</option>
+            <option>Фильтр солих</option>
+            <option>Засвар үйлчилгээ</option>
+            <option>Бусад хүсэлт</option>
+
+        </select>
+
+        <label for="message">Нэмэлт мэдээлэл</label>
+
+        <textarea id="message"
+                  placeholder="Хүсэлтээ дэлгэрэнгүй бичнэ үү"></textarea>
+
+        <button type="submit" class="btn">
+            Хүсэлт илгээх →
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- Доод хэсэг -->
+
+<footer>
+
+    <div>
+
+        <a href="#home" class="logo">VELORA.</a>
+
+        <p>BEYOND PURE WATER.</p>
+
+    </div>
+
+    <div class="footer-links">
+
+        <a href="#products">Бүтээгдэхүүн</a>
+
+        <a href="#service">Үйлчилгээ</a>
+
+        <a href="login.html">Миний бүртгэл</a>
+
+        <a href="admin.html">Админ демо</a>
+
+    </div>
+
+    <p>© 2026 VELORA.</p>
+
+</footer>
+
+
+<!-- Сагс -->
+
+<div class="cart-overlay" id="cartOverlay"
+     onclick="closeCart()">
+</div>
+
+<aside class="cart-panel" id="cartPanel">
+
+    <div class="cart-heading">
+
+        <h2>Миний сагс</h2>
+
+        <button onclick="closeCart()">✕</button>
+
+    </div>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-bottom">
+
+        <h3 id="cartTotal">Нийт: 0₮</h3>
+
+        <button class="btn" onclick="checkout()">
+            Захиалах →
+        </button>
+
+    </div>
+
+</aside>
+
+
+<!-- Мэдэгдэл -->
+
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+<script src="notifications.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA | Бүртгүүлэх</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-body">
+
+    <div class="login-box">
+
+        <a href="index.html" class="logo">VELORA.</a>
+
+        <h2>Шинээр бүртгүүлэх</h2>
+
+        <form id="registerForm">
+
+            <label>Таны нэр</label>
+            <input type="text" id="regName" required>
+
+            <label>Утасны дугаар</label>
+            <input type="tel" id="regPhone"
+                   pattern="[0-9]{8}" required>
+
+            <label>Хаяг</label>
+            <input type="text" id="regAddress" required>
+
+            <button type="submit">Бүртгүүлэх</button>
+
+        </form>
+
+        <a href="login.html">Нэвтрэх хэсэг рүү буцах</a>
+
+    </div>
+
+    <script src="login.js"></script>
+
+</body>
+</html>

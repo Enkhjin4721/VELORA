@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA | Миний бүртгэл</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="profile-body">
+
+    <header>
+
+        <a href="index.html" class="logo">VELORA.</a>
+
+        <nav>
+            <a href="index.html">Нүүр</a>
+            <a href="index.html#contact">Дуудлага өгөх</a>
+        </nav>
+
+        <button class="nav-btn" onclick="logout()">
+            Гарах
+        </button>
+
+    </header>
+
+    <main class="profile-main">
+
+        <h1 id="welcome"></h1>
+
+        <section class="admin-panel">
+
+            <h2>Миний мэдээлэл</h2>
+
+            <p id="myPhone"></p>
+
+            <p id="myAddress"></p>
+
+        </section>
+
+        <section class="admin-panel">
+
+            <h2>Миний фильтрүүд</h2>
+
+            <div id="myFilters"></div>
+
+        </section>
+
+        <section class="admin-panel">
+
+            <h2>Мэдэгдэл</h2>
+
+            <div id="myNotifications"></div>
+
+        </section>
+
+    </main>
+
+    <script src="profile.js"></script>
+<script src="notifications.js"></script>
+
+</body>
+</html>

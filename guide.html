@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA | Видео заавар</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background: #031326;
+            color: white;
+        }
+
+        .guide-hero {
+            padding: 100px 8%;
+            background: linear-gradient(
+                90deg, #031326ee, #03132655
+            ), url("hero.png") center/cover;
+        }
+
+        .guide-hero h1 {
+            font-size: clamp(35px, 5vw, 65px);
+            margin: 20px 0;
+            line-height: 1.2;
+        }
+
+        .guide-hero h1 span {
+            color: #70dcff;
+        }
+
+        .guide-hero p {
+            color: #b5cede;
+            line-height: 1.8;
+        }
+
+        .guide-heading {
+            text-align: center;
+            padding: 60px 20px 10px;
+        }
+
+        .guide-heading h2 {
+            font-size: 35px;
+            margin: 15px 0;
+        }
+
+        .guide-heading p {
+            color: #b5cede;
+        }
+
+        .guide-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            padding: 40px 8% 80px;
+        }
+
+        .guide-card {
+            background: #08243e;
+            border: 1px solid #70dcff30;
+            border-radius: 22px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .guide-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 0 35px #70dcff25;
+        }
+
+        .video-box {
+            position: relative;
+            background: black;
+        }
+
+        .guide-card iframe {
+            width: 100%;
+            aspect-ratio: 16/9;
+            border: none;
+            display: block;
+        }
+
+        .video-time {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #031326dd;
+            color: white;
+            padding: 7px 12px;
+            border-radius: 8px;
+            font-size: 12px;
+            pointer-events: none;
+        }
+
+        .guide-info {
+            padding: 28px;
+        }
+
+        .guide-info h3 {
+            font-size: 25px;
+            margin: 15px 0;
+        }
+
+        .guide-info p {
+            color: #b5cede;
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+
+        .guide-tag {
+            display: inline-block;
+            background: #70dcff20;
+            color: #70dcff;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        .filter-detail {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            background: #031326;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 22px;
+        }
+
+        .filter-detail img {
+            width: 75px;
+            height: 85px;
+            object-fit: contain;
+            background: white;
+            border-radius: 10px;
+        }
+
+        .filter-detail strong {
+            color: #70dcff;
+        }
+
+        .filter-detail p {
+            margin: 5px 0 0;
+            font-size: 14px;
+        }
+
+        .guide-button {
+            display: inline-block;
+            background: #70dcff;
+            color: #031326;
+            padding: 13px 22px;
+            border-radius: 9px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .guide-button:hover {
+            background: white;
+        }
+
+        .guide-link {
+            display: block;
+            color: #70dcff;
+            margin-top: 18px;
+            font-size: 13px;
+            text-decoration: none;
+        }
+
+        .guide-help {
+            text-align: center;
+            background: linear-gradient(
+                135deg, #08243e, #104b70
+            );
+            padding: 80px 8%;
+        }
+
+        .guide-help h2 {
+            font-size: 35px;
+            margin: 15px 0;
+        }
+
+        .guide-help p {
+            margin: 20px auto 30px;
+            color: #b5cede;
+            max-width: 650px;
+            line-height: 1.8;
+        }
+
+        @media(max-width: 800px) {
+            .guide-list {
+                grid-template-columns: 1fr;
+            }
+
+            .guide-hero {
+                padding: 70px 6%;
+            }
+
+            .guide-info {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <a href="index.html" class="logo">
+        VELORA<span>.</span>
+        <small>BEYOND PURE WATER</small>
+    </a>
+
+    <nav>
+        <a href="index.html">Нүүр</a>
+        <a href="index.html#products">Бүтээгдэхүүн</a>
+        <a href="index.html#service">Үйлчилгээ</a>
+        <a href="guide.html">Видео заавар</a>
+        <a href="login.html">Нэвтрэх</a>
+    </nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="guide-hero">
+
+    <p class="eyebrow">VELORA / SMART GUIDE</p>
+
+    <h1>
+        Зөв хэрэглээ.<br>
+        <span>Урт хугацааны чанар.</span>
+    </h1>
+
+    <p>
+        Цэвэр усны чанарыг хадгалах энгийн арчилгаа.<br>
+        Фильтр солих богино видео заавруудтай танилцаарай.
+    </p>
+
+</section>
+
+<!-- SECTION TITLE -->
+
+<section class="guide-heading">
+
+    <p class="eyebrow">VELORA VIDEO LIBRARY</p>
+
+    <h2>Фильтр солих заавар</h2>
+
+    <p>
+        Төхөөрөмжийн арчилгааг видео хэлбэрээр үзээрэй.
+    </p>
+
+</section>
+
+<section class="guide-list">
+
+    <!-- PP ФИЛЬТР -->
+
+    <article class="guide-card" id="pp">
+
+        <div class="video-box">
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/8UnnE4muRyU?start=111&end=133&rel=0"
+                title="PP фильтр солих"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+            <span class="video-time">00:22</span>
+
+        </div>
+
+        <div class="guide-info">
+
+            <span class="guide-tag">STAGE 01</span>
+
+            <h3>PP фильтр солих</h3>
+
+            <p>
+                Усанд агуулагдах элс, зэв, тунадас
+                болон жижиг бохирдлыг шүүнэ.
+            </p>
+
+            <div class="filter-detail">
+
+                <img src="pp.png" alt="PP фильтр">
+
+                <div>
+                    <strong>15,000₮</strong>
+                    <p>Солих хугацаа: 3–6 сар</p>
+                </div>
+
+            </div>
+
+            <a href="index.html#products" class="guide-button">
+                Фильтр захиалах →
+            </a>
+
+            <a class="guide-link"
+               href="https://www.youtube.com/watch?v=8UnnE4muRyU&t=111s"
+               target="_blank" rel="noopener">
+                YouTube дээр үзэх ↗
+            </a>
+
+        </div>
+
+    </article>
+
+    <!-- CARBON ФИЛЬТР -->
+
+    <article class="guide-card" id="carbon">
+
+        <div class="video-box">
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/8UnnE4muRyU?start=133&end=161&rel=0"
+                title="Carbon фильтр солих"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+            <span class="video-time">00:28</span>
+
+        </div>
+
+        <div class="guide-info">
+
+            <span class="guide-tag">STAGE 02</span>
+
+            <h3>Carbon фильтр солих</h3>
+
+            <p>
+                Усны хлор, тааламжгүй үнэр,
+                амтыг бууруулах зориулалттай.
+            </p>
+
+            <div class="filter-detail">
+
+                <img src="carbon.png" alt="Carbon фильтр">
+
+                <div>
+                    <strong>25,000₮</strong>
+                    <p>Солих хугацаа: 6 сар</p>
+                </div>
+
+            </div>
+
+            <a href="index.html#products" class="guide-button">
+                Фильтр захиалах →
+            </a>
+
+            <a class="guide-link"
+               href="https://www.youtube.com/watch?v=8UnnE4muRyU&t=133s"
+               target="_blank" rel="noopener">
+                YouTube дээр үзэх ↗
+            </a>
+
+        </div>
+
+    </article>
+
+    <!-- RO МЕМБРАН -->
+
+    <article class="guide-card" id="ro">
+
+        <div class="video-box">
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/8UnnE4muRyU?start=161&end=177&rel=0"
+                title="RO мембран солих"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+            <span class="video-time">00:16</span>
+
+        </div>
+
+        <div class="guide-info">
+
+            <span class="guide-tag">STAGE 03</span>
+
+            <h3>RO мембран солих</h3>
+
+            <p>
+                Урвуу осмосын технологиор усанд
+                ууссан зарим бохирдуулагчийг бууруулна.
+            </p>
+
+            <div class="filter-detail">
+
+                <img src="ro.png" alt="RO мембран">
+
+                <div>
+                    <strong>85,000₮</strong>
+                    <p>Солих хугацаа: 12–24 сар</p>
+                </div>
+
+            </div>
+
+            <a href="index.html#products" class="guide-button">
+                Фильтр захиалах →
+            </a>
+
+            <a class="guide-link"
+               href="https://www.youtube.com/watch?v=8UnnE4muRyU&t=161s"
+               target="_blank" rel="noopener">
+                YouTube дээр үзэх ↗
+            </a>
+
+        </div>
+
+    </article>
+
+    <!-- ШҮРШҮҮРИЙН ФИЛЬТР -->
+
+    <article class="guide-card" id="shower">
+
+        <div class="video-box">
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/MDaED-DnlAQ?rel=0"
+                title="Шүршүүрийн фильтр солих"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+            <span class="video-time">VIDEO GUIDE</span>
+
+        </div>
+
+        <div class="guide-info">
+
+            <span class="guide-tag">BATH CARE</span>
+
+            <h3>Шүршүүрийн фильтр солих</h3>
+
+            <p>
+                Шүршүүрийн ус шүүх төхөөрөмжийн
+                фильтр солих жишээ заавар.
+            </p>
+
+            <div class="filter-detail">
+
+                <img src="showerfilter.png"
+                     alt="Шүршүүрийн фильтр">
+
+                <div>
+                    <strong>35,000₮</strong>
+                    <p>Солих хугацаа: 3–6 сар</p>
+                </div>
+
+            </div>
+
+            <a href="index.html#products" class="guide-button">
+                Фильтр захиалах →
+            </a>
+
+            <a class="guide-link"
+               href="https://www.youtube.com/watch?v=MDaED-DnlAQ"
+               target="_blank" rel="noopener">
+                YouTube дээр үзэх ↗
+            </a>
+
+        </div>
+
+    </article>
+
+</section>
+
+<!-- ТУСЛАМЖ -->
+
+<section class="guide-help">
+
+    <p class="eyebrow">VELORA PROFESSIONAL CARE</p>
+
+    <h2>Танд тусламж хэрэгтэй юу?</h2>
+
+    <p>
+        Манай мэргэжлийн үйлчилгээний хэсгээс
+        фильтр солих, төхөөрөмж суурилуулах болон
+        засвар үйлчилгээний хүсэлт илгээгээрэй.
+    </p>
+
+    <a href="index.html#contact" class="guide-button">
+        Мэргэжилтэн дуудах →
+    </a>
+
+    <p style="font-size: 12px;">
+        Бичлэг болон солих хугацаа нь жишээ мэдээлэл.
+        Төхөөрөмжийн үйлдвэрлэгчийн зааврыг дагана уу.
+    </p>
+
+</section>
+
+<footer>
+
+    <a href="index.html" class="logo">VELORA.</a>
+
+    <p>© 2026 VELORA. Beyond Pure Water.</p>
+
+</footer>
+
+</body>
+</html>

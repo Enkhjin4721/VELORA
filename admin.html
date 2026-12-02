@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-body">
+
+    <aside class="sidebar">
+
+        <h2>VELORA.</h2>
+        <p>ADMIN PANEL</p>
+
+        <a href="#dashboard">Ерөнхий тойм</a>
+        <a href="#requests">Ирсэн хүсэлтүүд</a>
+        <a href="#filters">Фильтрийн бүртгэл</a>
+        <a href="#notifications">Мэдэгдэл</a>
+        <a href="index.html">Веб сайт руу буцах</a>
+
+    </aside>
+
+    <main class="admin-main">
+
+        <h1>Удирдлагын хэсэг</h1>
+        <p>VELORA үйлчилгээний систем</p>
+
+        <!-- Ерөнхий тойм -->
+
+        <section class="dashboard" id="dashboard">
+
+            <div class="stat-card">
+                <p>Нийт хүсэлт</p>
+                <h2 id="totalCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Шинэ хүсэлт</p>
+                <h2 id="newCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Дууссан хүсэлт</p>
+                <h2 id="doneCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Фильтрийн сануулга</p>
+                <h2 id="filterCount">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Ирсэн хүсэлтүүд -->
+
+        <section class="admin-panel" id="requests">
+
+            <h2>Ирсэн хүсэлтүүд</h2>
+
+            <div class="table-box">
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Нэр</th>
+                            <th>Утас</th>
+                            <th>Хаяг</th>
+                            <th>Үйлчилгээ</th>
+                            <th>Мэдээлэл</th>
+                            <th>Огноо</th>
+                            <th>Төлөв</th>
+                            <th>Үйлдэл</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="requestList">
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Фильтрийн бүртгэл -->
+
+        <section class="admin-panel" id="filters">
+
+            <h2>Фильтрийн бүртгэл</h2>
+
+            <form id="filterForm" class="admin-form">
+
+                <label>Хэрэглэгчийн нэр</label>
+                <input type="text" id="customerName" required>
+
+                <label>Утасны дугаар</label>
+                <input type="tel" id="customerPhone"
+                       pattern="[0-9]{8}" required>
+
+                <label>Фильтрийн төрөл</label>
+
+                <select id="filterType">
+                    <option>PP фильтр</option>
+                    <option>Carbon фильтр</option>
+                    <option>RO мембран</option>
+                    <option>Шүршүүрийн фильтр</option>
+                </select>
+
+                <label>Сүүлд сольсон огноо</label>
+                <input type="date" id="installDate" required>
+
+                <label>Дараагийн солих огноо</label>
+                <input type="date" id="nextDate" required>
+
+                <button type="submit">Бүртгэх</button>
+
+            </form>
+
+            <div class="table-box">
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Хэрэглэгч</th>
+                            <th>Утас</th>
+                            <th>Фильтр</th>
+                            <th>Сольсон огноо</th>
+                            <th>Дараагийн огноо</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="filterList">
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+        <!-- Мэдэгдэл -->
+
+        <section class="admin-panel" id="notifications">
+
+            <h2>Фильтр солих мэдэгдэл</h2>
+
+            <div id="notificationList"></div>
+
+        </section>
+
+    </main>
+
+   <script src="admin.js"></script>
+<script src="notifications.js"></script>
+
+</body>
+</html>
